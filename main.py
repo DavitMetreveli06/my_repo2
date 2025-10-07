@@ -1,0 +1,17 @@
+def function(a):
+      if a % 2 == 0: 
+            print("True") 
+      else: 
+            print("False")
+
+def sum_list(numbers):
+    
+      total  = 0
+      for n in numbers:
+            total += n
+
+      return total
+    
+print(sum_list([1,2,3,4]))
+print(sum_list([5,10,-3]))
+    
